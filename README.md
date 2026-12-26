@@ -6,6 +6,10 @@
 
 还没写过简历？从一次课程作业、一份兼职，或一场你参与过的学生活动聊起就行。
 
+**[下载 Ruyi 的简历模板（Word）](https://raw.githubusercontent.com/liuxuanzhang718/ruyi-resume/main/Ruyi%E7%9A%84%E7%AE%80%E5%8E%86%E6%A8%A1%E6%9D%BF.docx)**
+
+想先自己写一版？用 Word 打开模板，按方括号里的提示填写教育背景、实习经历、实践经历和其他信息，再把初稿和目标岗位一起发给 AI。
+
 ## 快速上手
 
 **1. 打开 AI 助手，新建对话**
